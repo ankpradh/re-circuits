@@ -1,0 +1,61 @@
+# P = Sigma* a
+# Q = Sigma* bb Sigma*
+# R = (Sigma Sigma)*
+alphabet: [a, b]
+
+automata:
+  P:
+    states: [p0, p1]
+    initial: p0
+    accepting: [p1]
+    transitions:
+      p0: {a: p1}
+      p1: {b: p0}
+
+  Q:
+    states: [q0, q1, q2]
+    initial: q0
+    accepting: [q2]
+    transitions:
+      q0: {b: q1}
+      q1: {a: q0, b: q2}
+
+  R:
+    states: [r0, r1]
+    initial: r0
+    accepting: [r0]
+    transitions:
+      r0: {a: r1, b: r1}
+      r1: {a: r0, b: r0}
+
+circuits:
+  target: "(P & ~Q) | R"
+  conjunction: "P & Q"
+  disjunction: "P | Q | R"
+  complement_q: "~Q"
+  p_or_r: "P | R"
+  p_only: "P"
+  exclusive_p_q: "(P & ~Q) | (~P & Q)"
+  always: "True"
+  never: "False"
+  target_dag:
+    gates:
+      not_q: {op: not, inputs: [Q]}
+      eligible: {op: and, inputs: [P, not_q]}
+      result: {op: or, inputs: [eligible, R]}
+    output: result
+  shared_expression: "((P & R) | Q) & ((P & R) | ~Q)"
+  shared_dag:
+    gates:
+      both: {op: and, inputs: [P, R]}
+      not_q: {op: not, inputs: [Q]}
+      left: {op: or, inputs: [both, Q]}
+      right: {op: or, inputs: [both, not_q]}
+      result: {op: and, inputs: [left, right]}
+    output: result
+
+traces:
+  paper: [b, a, b, b, a, b, a, b]
+  before_bb: [a, b, a, a]
+  after_bb: [b, b, a, b]
+  alternating: [a, b, a, b, a, b]

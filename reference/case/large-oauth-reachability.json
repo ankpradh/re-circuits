@@ -1,0 +1,83 @@
+{
+  "complete": true,
+  "metadata": {
+    "dependencies": {
+      "PyYAML": "6.0.3",
+      "numpy": "2.5.3",
+      "scipy": "1.18.1"
+    },
+    "platform": "macOS-26.2-arm64-arm-64bit",
+    "python": "3.12.13",
+    "schema_version": 1,
+    "settings": {
+      "state_limit": 60000000,
+      "time_limit": 1800
+    }
+  },
+  "rows": [
+    {
+      "accepting_vectors": 1,
+      "boolean_support": [
+        "Code",
+        "Lifetime",
+        "Nonce",
+        "Par",
+        "Pkce",
+        "Rate",
+        "Revoke",
+        "Sender",
+        "StepUp"
+      ],
+      "complete": true,
+      "cube_vectors": 512,
+      "dropped": [
+        "Revoke"
+      ],
+      "minimum_support": [
+        "Code",
+        "Pkce",
+        "Par",
+        "Lifetime",
+        "Sender",
+        "Nonce",
+        "StepUp",
+        "Rate"
+      ],
+      "minimum_support_exact": true,
+      "policy": "fapi2",
+      "product_states": 23356796,
+      "reachable_vectors": 384,
+      "seconds": 69.20145520847291
+    },
+    {
+      "accepting_vectors": 33,
+      "boolean_support": [
+        "Client",
+        "Code",
+        "Device",
+        "Lifetime",
+        "Pkce",
+        "Rate",
+        "Revoke"
+      ],
+      "complete": true,
+      "cube_vectors": 2048,
+      "dropped": [
+        "Revoke"
+      ],
+      "minimum_support": [
+        "Code",
+        "Client",
+        "Device",
+        "Pkce",
+        "Lifetime",
+        "Rate"
+      ],
+      "minimum_support_exact": true,
+      "policy": "tenant",
+      "product_states": 25192028,
+      "reachable_vectors": 449,
+      "seconds": 81.26849158294499
+    }
+  ]
+}

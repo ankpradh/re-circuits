@@ -1,0 +1,28 @@
+\documentclass[tikz,border=3pt]{standalone}
+\usepackage{pgfplots}
+\usetikzlibrary{plotmarks}
+\pgfplotsset{compat=1.18}
+\definecolor{plotblue}{RGB}{0,83,151}
+\definecolor{plotred}{RGB}{180,53,31}
+\definecolor{plotgreen}{RGB}{0,111,80}
+\definecolor{plotpurple}{RGB}{112,56,140}
+\begin{document}
+\begin{tikzpicture}
+\begin{axis}[width=12cm,
+height=7cm,
+scale only axis,
+xlabel={Component states (total)},
+ylabel={States},
+grid=major,
+legend style={at={(0.02,0.98)},anchor=north west,draw=black!75,fill=white,rounded corners=1pt,font=\small,inner sep=3pt},legend cell align=left,
+enlarge x limits=0.05,
+enlarge y limits=0.08,
+xmode=log,
+ymode=log]
+\addplot+[only marks,mark=o,mark size=2.7pt,mark options={solid,line width=0.9pt,fill=white},color=plotblue] coordinates {(8,14) (12,51) (12,54) (10,20) (12,60) (16,201) (32,247) (24,455) (8,12) (12,55) (12,23) (10,20) (12,44) (16,198) (32,251) (24,482) (8,16) (12,59) (12,22) (10,8) (12,44) (16,181) (32,255) (24,461) (32,8) (48,8) (128,16) (192,16) (128,8) (32,8) (48,8) (128,16) (192,16) (128,8) (16,186) (16,144) (16,186) (16,126) (16,230) (16,108) (12,3) (12,9) (12,81) (12,3) (12,9) (12,81) (12,3) (12,9) (12,81) (18,229) (18,229) (18,229) (18,229) (18,229) (18,254) (18,254) (18,254) (18,254) (18,254) (18,172) (18,172) (18,172) (18,172) (18,172) (50,50) (100,2500) (100,100) (200,10000) (50,50) (100,2500) (100,100) (200,9999) (4,4) (10,10) (18,18) (3,3) (3,3) (4,4) (6,6) (3,3) (4,4) (10,10) (18,18) (3,3) (3,3) (4,4) (6,6) (3,3) (6,7) (16,55) (30,379) (40,1759) (6,7) (16,55) (30,379) (40,1759)};
+\addlegendentry{reachable product}
+\addplot+[only marks,mark=star,mark size=2.7pt,mark options={solid,line width=0.9pt,fill=plotred},color=plotred] coordinates {(8,12) (12,15) (12,9) (10,8) (12,2) (16,32) (32,16) (24,64) (8,3) (12,16) (12,7) (10,4) (12,5) (16,1) (32,251) (24,8) (8,16) (12,16) (12,7) (10,1) (12,4) (16,1) (32,1) (24,64) (32,8) (48,8) (128,16) (192,16) (128,8) (32,8) (48,8) (128,16) (192,16) (128,8) (16,126) (16,144) (16,186) (16,126) (16,230) (16,79) (12,3) (12,9) (12,81) (12,3) (12,9) (12,81) (12,3) (12,9) (12,81) (18,163) (18,163) (18,5) (18,1) (18,2) (18,254) (18,254) (18,9) (18,1) (18,3) (18,74) (18,74) (18,6) (18,1) (18,3) (50,50) (100,2500) (100,100) (200,10000) (50,50) (100,50) (100,100) (200,100) (4,4) (10,10) (18,18) (3,3) (3,3) (4,4) (6,6) (3,3) (4,4) (10,10) (18,18) (3,3) (3,3) (4,4) (6,6) (3,3) (6,7) (16,55) (30,379) (40,1759) (6,7) (16,55) (30,379) (40,1759)};
+\addlegendentry{minimal target DFA}
+\end{axis}
+\end{tikzpicture}
+\end{document}

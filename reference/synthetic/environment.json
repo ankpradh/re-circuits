@@ -1,0 +1,93 @@
+{
+  "allocation_method": "Separate tracemalloc execution of Python allocations only.",
+  "analysis_elapsed_seconds": 597.134264334105,
+  "benchmark_schema_version": 2,
+  "config": {
+    "ablation_max_component_states": 64,
+    "ablation_max_reachable_states": 10000,
+    "backend": "vectorized",
+    "exhaustive_support_max_variables": 8,
+    "frontier_max_variables": 4,
+    "measurement_repeats": 5,
+    "minimum_sample_seconds": 0.01,
+    "online_minimum_sample_seconds": 0.03,
+    "ordinary_support_max_variables": 16,
+    "policy_counts": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      32
+    ],
+    "product_state_limit": 50000,
+    "product_time_limit_seconds": 30,
+    "residual_max_h": 10,
+    "synthesis_gate_limit": 5,
+    "synthesis_max_profiles": 16,
+    "synthesis_max_variables": 4,
+    "synthesis_state_limit": 100000,
+    "synthesis_time_limit_seconds": 15
+  },
+  "cpu_count": 10,
+  "generator_version": "2.0",
+  "machine": "arm64",
+  "metadata": {
+    "dependencies": {
+      "PyYAML": "6.0.3",
+      "numpy": "2.5.3",
+      "scipy": "1.18.1"
+    },
+    "manifest_sha256": "9969c93cdf75788cc73ae3348f9d68d28e78300ec7ab4c9a1b4000fdc66d6643",
+    "platform": "macOS-26.2-arm64-arm-64bit",
+    "python": "3.12.13",
+    "schema_version": 1,
+    "settings": {
+      "ablation_max_component_states": 64,
+      "ablation_max_reachable_states": 10000,
+      "backend": "vectorized",
+      "exhaustive_support_max_variables": 8,
+      "frontier_max_variables": 4,
+      "measurement_repeats": 5,
+      "minimum_sample_seconds": 0.01,
+      "online_minimum_sample_seconds": 0.03,
+      "ordinary_support_max_variables": 16,
+      "policy_counts": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32
+      ],
+      "product_state_limit": 50000,
+      "product_time_limit_seconds": 30,
+      "residual_max_h": 10,
+      "synthesis_gate_limit": 5,
+      "synthesis_max_profiles": 16,
+      "synthesis_max_variables": 4,
+      "synthesis_state_limit": 100000,
+      "synthesis_time_limit_seconds": 15
+    }
+  },
+  "packages": {
+    "PyYAML": "6.0.3",
+    "setuptools": null
+  },
+  "pdflatex": "pdfTeX 3.141592653-2.6-1.40.29 (TeX Live 2026)",
+  "physical_memory_bytes": 17179869184,
+  "platform": "macOS-26.2-arm64-arm-64bit",
+  "processor": "arm",
+  "python": "3.12.13 (main, May 10 2026, 19:20:41) [Clang 22.1.3 ]",
+  "resource_limits": {
+    "process_memory_bytes": null,
+    "product_seconds_per_invocation": 30,
+    "product_states": 50000,
+    "synthesis_seconds_per_search": 15,
+    "synthesis_states": 100000
+  },
+  "result_schema_version": 4,
+  "resumed": false,
+  "timing_method": "calibrated batches, raw perf_counter and process_time samples, median and interquartile range",
+  "uv": "uv 0.11.16 (135a36367 2026-05-21 aarch64-apple-darwin)"
+}

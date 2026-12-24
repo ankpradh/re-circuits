@@ -1,0 +1,72 @@
+{
+  "ehr": {
+    "10": [
+      "Consent",
+      "Glass",
+      "Idle",
+      "Lockout",
+      "Mfa",
+      "MinNec",
+      "Reauth",
+      "Review",
+      "StepUp",
+      "Treat"
+    ],
+    "11": [
+      "Consent",
+      "Glass",
+      "Idle",
+      "Lockout",
+      "Mfa",
+      "MinNec",
+      "Reauth",
+      "Review",
+      "Snoop",
+      "StepUp",
+      "Treat"
+    ],
+    "12": [
+      "Consent",
+      "Debug",
+      "Glass",
+      "Idle",
+      "Lockout",
+      "Mfa",
+      "MinNec",
+      "Reauth",
+      "Review",
+      "Snoop",
+      "StepUp",
+      "Treat"
+    ]
+  },
+  "ics": {
+    "11": [
+      "Direct",
+      "Dual",
+      "Estop",
+      "Interlock",
+      "LocRem",
+      "Ovr",
+      "Rate",
+      "Sa",
+      "Sbo",
+      "Test",
+      "Tls"
+    ],
+    "12": [
+      "Direct",
+      "Dual",
+      "Estop",
+      "Interlock",
+      "LocRem",
+      "Ovr",
+      "Poll",
+      "Rate",
+      "Sa",
+      "Sbo",
+      "Test",
+      "Tls"
+    ]
+  }
+}

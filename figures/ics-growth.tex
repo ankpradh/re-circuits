@@ -1,0 +1,15 @@
+\documentclass[tikz,border=3pt]{standalone}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.18}
+\definecolor{plotblue}{RGB}{0,83,151}\definecolor{plotred}{RGB}{180,53,31}\definecolor{plotgreen}{RGB}{0,111,80}
+\begin{document}\begin{tikzpicture}
+\begin{axis}[width=10cm,height=6cm,ymode=log,ylabel={states},grid=major,xtick={1,...,12},xticklabels={{Sbo},{$\lor$Direct},{+Sa},{$\lor$Tls},{+Dual},{$\lor$Ovr},{+Estop},{+Test},{+LocRem},{+Interlock},{+Rate},{+Poll}},xticklabel style={rotate=45,anchor=east,font=\small},legend style={at={(0.5,1.03)},anchor=south,legend columns=2,font=\small}]
+\addplot+[plotblue, mark=o] coordinates {(1,46) (2,48) (3,62) (4,65) (5,78) (6,96) (7,99) (8,104) (9,107) (10,115) (11,200) (12,222)};
+\addlegendentry{components $\sum|Q_i|$}
+\addplot+[plotred, mark=star] coordinates {(1,46) (2,48) (3,289) (4,579) (5,1425) (6,22277) (7,53505) (8,223721) (9,572217) (10,4452321) (11,243982513)};
+\addlegendentry{reachable product}
+\addplot+[plotgreen, mark=+] coordinates {(1,46) (2,48) (3,194) (4,242) (5,326) (6,8455) (7,11197) (8,34309) (9,52465) (10,259122)};
+\addlegendentry{minimal DFA}
+\addplot+[plotred, only marks, mark=triangle*] coordinates {(12,243982513)};
+\addlegendentry{lower bound}
+\end{axis}\end{tikzpicture}\end{document}

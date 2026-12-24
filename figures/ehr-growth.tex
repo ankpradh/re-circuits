@@ -1,0 +1,15 @@
+\documentclass[tikz,border=3pt]{standalone}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.18}
+\definecolor{plotblue}{RGB}{0,83,151}\definecolor{plotred}{RGB}{180,53,31}\definecolor{plotgreen}{RGB}{0,111,80}
+\begin{document}\begin{tikzpicture}
+\begin{axis}[width=10cm,height=6cm,ymode=log,ylabel={states},grid=major,xtick={1,...,12},xticklabels={{Mfa},{+Idle},{$\lor$Glass},{+Treat},{+Lockout},{+Reauth},{+StepUp},{+Review},{+Consent},{+MinNec},{+Snoop},{$\neg$Debug}},xticklabel style={rotate=45,anchor=east,font=\small},legend style={at={(0.5,1.03)},anchor=south,legend columns=2,font=\small}]
+\addplot+[plotblue, mark=o] coordinates {(1,9) (2,27) (3,56) (4,65) (5,86) (6,149) (7,156) (8,159) (9,186) (10,192) (11,319) (12,321)};
+\addlegendentry{components $\sum|Q_i|$}
+\addplot+[plotred, mark=star] coordinates {(1,9) (2,65) (3,1009) (4,9081) (5,133866) (6,615141) (7,1913076) (8,5653296) (9,152638992) (10,528269850)};
+\addlegendentry{reachable product}
+\addplot+[plotgreen, mark=+] coordinates {(1,9) (2,24) (3,462) (4,3493) (5,45429) (6,45429) (7,113181) (8,216181)};
+\addlegendentry{minimal DFA}
+\addplot+[plotred, only marks, mark=triangle*] coordinates {(11,528269850) (12,528269850)};
+\addlegendentry{lower bound}
+\end{axis}\end{tikzpicture}\end{document}

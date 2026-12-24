@@ -1,0 +1,24 @@
+[project]
+name = "re-circuits"
+version = "0.1.0"
+description = "Runtime enforcement circuits"
+dependencies = ["PyYAML>=6,<7"]
+authors = [
+    { name="Ankit Pradhan", email="ankpradh@utexas.edu" },
+]
+readme = "README.md"
+requires-python = ">=3.10"
+
+[project.optional-dependencies]
+experiments = ["numpy>=1.26,<3", "scipy>=1.11,<2"]
+
+[project.scripts]
+recirc = "recirc.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["recirc"]
+include-package-data = false

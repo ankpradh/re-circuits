@@ -1,0 +1,17 @@
+product_state_limit: 50000
+product_time_limit_seconds: 30
+measurement_repeats: 5
+minimum_sample_seconds: 0.01
+online_minimum_sample_seconds: 0.03
+residual_max_h: 10
+ordinary_support_max_variables: 16
+exhaustive_support_max_variables: 8
+synthesis_max_variables: 4
+synthesis_max_profiles: 16
+synthesis_gate_limit: 5
+synthesis_state_limit: 100000
+synthesis_time_limit_seconds: 15
+frontier_max_variables: 4
+ablation_max_reachable_states: 10000
+ablation_max_component_states: 64
+policy_counts: [1, 2, 4, 8, 16, 32]

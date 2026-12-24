@@ -1,0 +1,13 @@
+\documentclass[tikz,border=3pt]{standalone}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.18}
+\definecolor{plotblue}{RGB}{0,83,151}\definecolor{plotred}{RGB}{180,53,31}\definecolor{plotgreen}{RGB}{0,111,80}
+\begin{document}\begin{tikzpicture}
+\begin{axis}[width=10cm,height=6cm,ymode=log,ylabel={states},grid=major,xtick={1,...,11},xticklabels={{Code},{+Pkce},{$\lor$Client},{$\lor$Device},{+Revoke},{+Lifetime},{+Rate},{$\lor$+Par},{+Sender},{+Nonce},{+StepUp}},xticklabel style={rotate=45,anchor=east,font=\small},legend style={at={(0.5,1.03)},anchor=south,legend columns=2,font=\small}]
+\addplot+[plotblue, mark=o] coordinates {(1,20) (2,22) (3,25) (4,198) (5,201) (6,218) (7,429) (8,438) (9,440) (10,447) (11,460)};
+\addlegendentry{components $\sum|Q_i|$}
+\addplot+[plotred, mark=star] coordinates {(1,20) (2,40) (3,43) (4,215) (5,426) (6,2959) (7,67185) (8,257136) (9,514262) (10,3360840) (11,25192028)};
+\addlegendentry{reachable product}
+\addplot+[plotgreen, mark=+] coordinates {(1,20) (2,20) (3,23) (4,195) (5,195) (6,239) (7,11001) (8,11001) (9,11001) (10,11001) (11,11001)};
+\addlegendentry{minimal DFA}
+\end{axis}\end{tikzpicture}\end{document}

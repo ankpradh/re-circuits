@@ -1,0 +1,94 @@
+{
+  "source": "Results from Intel server runs.",
+  "exact": {
+    "oauth/fapi2": {
+      "product": 23356796,
+      "minimal": 953790
+    },
+    "oauth/tenant": {
+      "product": 25192028,
+      "minimal": 11001
+    },
+    "oauth/growth/11": {
+      "product": 25192028,
+      "minimal": 11001
+    },
+    "ehr/conj": {
+      "product": 763172928
+    },
+    "ics/override-auth": {
+      "product": 234882305
+    },
+    "ehr/growth/9": {
+      "product": 152638992
+    },
+    "ehr/growth/10": {
+      "product": 528269850
+    },
+    "ics/growth/11": {
+      "product": 243982513
+    }
+  },
+  "state_limit": {
+    "ehr/deny-ovr": {
+      "reported_strict_lower_bound": 1043693678,
+      "nominal_cap": 1000000000
+    },
+    "ehr/first-app": {
+      "reported_strict_lower_bound": 1043693678,
+      "nominal_cap": 1000000000
+    },
+    "ehr/only-one": {
+      "reported_strict_lower_bound": 1043693678,
+      "nominal_cap": 1000000000
+    }
+  },
+  "memory_limit": {
+    "ehr/full": {
+      "reported_strict_lower_bound": 210000000,
+      "memory_limit_gb": 50,
+      "peak_memory_gb_range": [
+        47,
+        49
+      ],
+      "inferred_inclusive_lower_bound": 528269850
+    },
+    "ehr/growth/11": {
+      "reported_strict_lower_bound": 210000000,
+      "memory_limit_gb": 50,
+      "peak_memory_gb_range": [
+        47,
+        49
+      ],
+      "inferred_inclusive_lower_bound": 528269850
+    },
+    "ehr/growth/12": {
+      "reported_strict_lower_bound": 210000000,
+      "memory_limit_gb": 50,
+      "peak_memory_gb_range": [
+        47,
+        49
+      ],
+      "inferred_inclusive_lower_bound": 528269850
+    },
+    "ics/any-sec": {
+      "reported_strict_lower_bound": 207000000,
+      "memory_limit_gb": 50,
+      "peak_memory_gb_range": [
+        47,
+        49
+      ],
+      "inferred_inclusive_lower_bound": 243982513
+    },
+    "ics/growth/12": {
+      "reported_strict_lower_bound": 207000000,
+      "memory_limit_gb": 50,
+      "peak_memory_gb_range": [
+        47,
+        49
+      ],
+      "inferred_inclusive_lower_bound": 243982513
+    }
+  },
+  "inference": "Nested component banks: projection maps the reachable full product onto the reachable sub-bank product. Final EHR and ICS growth circuits are equivalent to full and any-sec, respectively."
+}

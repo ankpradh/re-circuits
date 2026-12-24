@@ -1,0 +1,13 @@
+\documentclass[tikz,border=3pt]{standalone}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.18}
+\definecolor{plotblue}{RGB}{0,83,151}\definecolor{plotred}{RGB}{180,53,31}\definecolor{plotgreen}{RGB}{0,111,80}
+\begin{document}\begin{tikzpicture}
+\begin{axis}[width=9cm,height=6cm,ymode=log,xlabel={scale $s$ (patients)},ylabel={states},grid=major,legend style={at={(0.5,1.03)},anchor=south,legend columns=2,font=\small},xtick=data]
+\addplot+[plotblue, mark=o] coordinates {(1,107) (2,115) (3,137) (4,199) (5,377)};
+\addlegendentry{component states $\sum|Q_i|$}
+\addplot+[plotred, mark=star] coordinates {(1,50760) (2,253800) (3,1370520) (4,7766280) (5,45227160)};
+\addlegendentry{reachable product}
+\addplot+[plotgreen, mark=+] coordinates {(1,481) (2,2881) (3,17281) (4,103681)};
+\addlegendentry{minimal DFA}
+\end{axis}\end{tikzpicture}\end{document}

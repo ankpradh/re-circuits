@@ -1,0 +1,28 @@
+\documentclass[tikz,border=3pt]{standalone}
+\usepackage{pgfplots}
+\usetikzlibrary{plotmarks}
+\pgfplotsset{compat=1.18}
+\definecolor{plotblue}{RGB}{0,83,151}
+\definecolor{plotred}{RGB}{180,53,31}
+\definecolor{plotgreen}{RGB}{0,111,80}
+\definecolor{plotpurple}{RGB}{112,56,140}
+\begin{document}
+\begin{tikzpicture}
+\begin{axis}[width=12cm,
+height=7cm,
+scale only axis,
+xlabel={Reached acceptance profiles},
+ylabel={Observed components},
+grid=major,
+legend style={at={(0.02,0.98)},anchor=north west,draw=black!75,fill=white,rounded corners=1pt,font=\small,inner sep=3pt},legend cell align=left,
+enlarge x limits=0.05,
+enlarge y limits=0.08,
+xmode=log,
+ymin=0]
+\addplot+[only marks,mark=o,mark size=2.7pt,mark options={solid,line width=0.9pt,fill=white},color=plotblue] coordinates {(4,2) (5,2) (10,2) (20,4) (60,1) (201,5) (4,1) (8,2) (3,1) (8,2) (11,2) (20,2) (44,3) (197,0) (4,2) (8,1) (4,2) (8,2) (10,3) (1,1) (44,2) (1,0) (4,0) (8,2) (3,4) (6,6) (14,8) (16,12) (8,16) (3,4) (6,6) (13,8) (16,12) (8,16) (16,4) (16,4) (16,4) (16,4) (16,4) (16,4) (2,4) (4,4) (16,4) (2,4) (4,4) (16,4) (2,4) (4,4) (16,4) (35,6) (35,6) (35,2) (35,0) (35,1) (52,6) (52,6) (52,2) (52,0) (52,1) (32,6) (32,6) (32,2) (32,0) (32,1) (2,1) (4,2) (2,1) (4,2) (2,1) (4,1) (2,1) (4,1) (2,1) (2,1) (2,1) (2,1) (2,1) (2,1) (2,1) (2,1) (2,1) (2,1) (2,1) (2,1) (2,1) (2,1) (2,1) (2,1) (4,2) (16,4) (64,6) (256,8) (4,2) (16,4) (64,6) (256,8)};
+\addlegendentry{ordinary Boolean support}
+\addplot+[only marks,mark=star,mark size=2.7pt,mark options={solid,line width=0.9pt,fill=plotred},color=plotred] coordinates {(4,2) (5,2) (10,2) (20,3) (60,1) (201,5) (4,1) (8,2) (3,1) (8,2) (11,2) (20,2) (44,3) (197,0) (4,2) (8,1) (4,2) (8,2) (10,3) (1,0) (44,2) (1,0) (4,0) (8,2) (3,1) (6,1) (14,1) (16,1) (8,1) (3,1) (6,1) (13,1) (16,1) (8,1) (16,4) (16,4) (16,4) (16,4) (16,4) (16,4) (2,1) (4,2) (16,4) (2,1) (4,2) (16,4) (2,1) (4,2) (16,4) (35,6) (35,6) (35,2) (35,0) (35,1) (52,6) (52,6) (52,2) (52,0) (52,1) (32,5) (32,5) (32,2) (32,0) (32,1) (2,1) (4,2) (2,1) (4,2) (2,1) (4,1) (2,1) (4,1) (2,1) (2,1) (2,1) (2,1) (2,1) (2,1) (2,1) (2,1) (2,1) (2,1) (2,1) (2,1) (2,1) (2,1) (2,1) (2,1) (4,2) (16,4) (64,6) (256,8) (4,2) (16,4) (64,6) (256,8)};
+\addlegendentry{minimum sufficient support}
+\end{axis}
+\end{tikzpicture}
+\end{document}

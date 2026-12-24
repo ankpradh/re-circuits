@@ -1,0 +1,46 @@
+{
+  "accepting_vectors": 2,
+  "boolean_support": [
+    "Consent",
+    "Debug",
+    "Idle",
+    "Mfa",
+    "MinNec",
+    "Pwd",
+    "Reauth",
+    "Treat"
+  ],
+  "complete": true,
+  "cube_vectors": 256,
+  "dropped": [
+    "Mfa",
+    "Reauth"
+  ],
+  "metadata": {
+    "dependencies": {
+      "PyYAML": "6.0.3",
+      "numpy": "2.5.3",
+      "scipy": "1.18.1"
+    },
+    "platform": "macOS-26.2-arm64-arm-64bit",
+    "python": "3.12.13",
+    "schema_version": 1,
+    "settings": {
+      "patients": 5,
+      "state_limit": 60000000,
+      "time_limit": 1800
+    }
+  },
+  "minimum_support": [
+    "Pwd",
+    "Idle",
+    "Treat",
+    "Consent",
+    "MinNec",
+    "Debug"
+  ],
+  "minimum_support_exact": true,
+  "product_states": 45227160,
+  "reachable_vectors": 144,
+  "seconds": 259.9628659579903
+}
